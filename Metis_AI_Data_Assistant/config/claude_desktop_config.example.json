@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "metis-data": {
+      "command": "C:\\Metis\\venv\\Scripts\\python.exe",
+      "args": ["C:\\Metis\\connector\\metis_server.py"],
+      "env": {
+        "METIS_SQL_SERVER": "yourserver.database.windows.net",
+        "METIS_SQL_DATABASE": "FinanceDW",
+        "METIS_SQL_USER": "ai_reader",
+        "METIS_SQL_PASSWORD": "the-password-from-step-1",
+        "METIS_SQL_DRIVER": "ODBC Driver 18 for SQL Server",
+        "METIS_SQL_TRUST_CERT": "no",
+        "METIS_MAX_ROWS": "500",
+        "METIS_QUERY_TIMEOUT": "30"
+      }
+    }
+  }
+}

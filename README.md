@@ -11,6 +11,7 @@ This repository showcases selected projects. Work built on company data has been
 
 | Project | Summary | Stack |
 |---|---|---|
+| [Metis: AI Data Assistant](Metis_AI_Data_Assistant) | Read-only AI assistant that answers leadership questions in plain English from secured, self-documenting SQL views over 11 years of GL data | T-SQL, Python, MCP, pytest, PowerShell |
 | [Enterprise Store Performance Ranking](Store_Performance_Ranking) | Weighted percentile ranking of 200+ stores across Financial, Efficiency, HR, and Operations dimensions for executive reviews | Power BI (DAX), SQL Server, Power Query, Python |
 | [Financial Performance & Cost Diagnostics](Financial_Review_Dashboard) | Multi-year Actual vs. Last Year vs. Budget reporting with drill-through from KPIs to GL-level cost detail | Power BI, SQL Server, DAX time intelligence |
 | [Financial Data Pipeline & Predictive Modeling](Financial_Data_Pipeline) | SQL Server to Python pipeline that reshapes multi-year financials and models food and labor cost drivers | Python (pandas, scikit-learn), SQL Server, SQLAlchemy |

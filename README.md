@@ -5,7 +5,15 @@ Senior Data Analyst | Analytics Engineer · Orange County, CA
 
 I build and own the analytics systems executives use to run the business. As the sole data analyst for a 200+ location restaurant franchisee, I manage the full stack: SQL Server, automated Azure pipelines, Python predictive models, and 20+ Power BI dashboards across finance, operations, HR, risk, and marketing.
 
-This repository showcases selected projects. Work built on company data has been rewritten to run on **synthetic data**, so the methods are shown without exposing any confidential information.
+This repository showcases selected projects. Work built on company data has been rewritten to run on **synthetic data**, and dashboard screenshots have store identifiers and names masked, so the methods are shown without exposing any confidential information.
+
+## Case Studies
+
+| Project | Summary | Stack |
+|---|---|---|
+| [Enterprise Store Performance Ranking](Store_Performance_Ranking) | Weighted percentile ranking of 200+ stores across Financial, Efficiency, HR, and Operations dimensions for executive reviews | Power BI (DAX), SQL Server, Power Query, Python |
+| [Financial Performance & Cost Diagnostics](Financial_Review_Dashboard) | Multi-year Actual vs. Last Year vs. Budget reporting with drill-through from KPIs to GL-level cost detail | Power BI, SQL Server, DAX time intelligence |
+| [Financial Data Pipeline & Predictive Modeling](Financial_Data_Pipeline) | SQL Server to Python pipeline that reshapes multi-year financials and models food and labor cost drivers | Python (pandas, scikit-learn), SQL Server, SQLAlchemy |
 
 ## Featured Projects
 

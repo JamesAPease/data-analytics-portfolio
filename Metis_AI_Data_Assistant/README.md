@@ -10,6 +10,10 @@ Designed and built the proof of concept end to end: database security, the SQL v
 
 ## How It Works
 
+![Metis architecture: SQL data and SharePoint documents feed an AI assistant that answers in plain English](metis_architecture.png)
+
+The SQL path in detail:
+
 ```mermaid
 flowchart LR
     U[Executive asks a question<br/>in Claude Desktop] --> AI[AI model]
@@ -24,6 +28,13 @@ flowchart LR
 1. **The AI reads the business rules first.** A data dictionary defines what people mean by "sales", "labor %", "net food cost" and "EBITDA", so answers match the Power BI measures leadership already trusts.
 2. **It only sees curated views.** Two views in an `ai` schema flatten the raw tables into one clean, documented shape. Every view and column carries a description stored in the database, which the AI reads before writing a query.
 3. **It writes T-SQL, and the connector checks it before it runs.** Results are capped, timed out, and logged.
+
+### Added Since the First Version
+
+- **SharePoint documents.** The assistant is also connected to SharePoint, so it can draw on standard operating procedures and other company documents alongside the financial data. This supports stronger SOP documentation across departments.
+- **Daily sales.** A daily sales view now sits next to the monthly GL view.
+
+These additions are described here for context. The code in this folder covers the original SQL connector and its two views.
 
 ## Safety: Defense in Depth
 

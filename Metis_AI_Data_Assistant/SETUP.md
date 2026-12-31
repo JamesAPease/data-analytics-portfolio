@@ -45,7 +45,7 @@ mkdir C:\Metis
 cd C:\Metis
 python -m venv venv
 venv\Scripts\pip install -r connector\requirements.txt
-venv\Scripts\python -m pytest connector\test_metis_server.py -q    # expect: 19 passed
+venv\Scripts\python -m pytest connector\test_metis_server.py -q    # expect: 21 passed
 ```
 
 ## Step 3: Data dictionary (1-2 hours, the most valuable hour of the pilot)
